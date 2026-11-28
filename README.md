@@ -15,9 +15,3 @@ Kode Sumber (Source Code) HTML, CSS untuk antarmuka pengguna (frontend) dan SQL 
 <strong>Logo & Elemen Visual: Logo ikon Struk belanja dengan warna biru dan putih.</strong>
 <img src="KasirKu.jpg" alt="Gambar Logo KasirKu" width="150">
 <b>Fungsi Perlindungan: Mencegah pengembang lain membuat Web serupa dengan nama atau logo yang membingungkan konsumen.</b>
-
-
-<h2>C. Pemilihan Lisensi Distribusi</h2>
-<p>Jenis Lisensi Yang Dipilih: MIT License</p>
-<p>Alasan Pemilihan Lisensi: Saya memilih MIT License karna, MIT License memang mengizinkan siapa saja untuk menggunakan, memodifikasi, mendistribusikan, bahkan menjual kembali software tersebut secara komersial.</p>
-<h3>Draf Berkas LICENSE (Siap Diunggah</h3>
