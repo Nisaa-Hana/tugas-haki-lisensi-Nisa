@@ -8,13 +8,13 @@ KasirKu ini dibuat untuk menggantikan pencatatan transaksi secara manual sehingg
 <h5>Objek Yang Dilindungi:
 Kode Sumber (Source Code) HTML, CSS untuk antarmuka pengguna (frontend) dan SQL (backend).</h5>
 <h5>Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Figma (file layout, skema warna, dan ikon kustom).</h5>
-<p></p>Dokumen Perancangan Web KasirKu dibuat berbentuk Word</p>
+<h5>Dokumen Perancangan Web KasirKu dibuat berbentuk Word</h5>
 <p>Pernyataan Hak Cipta: Hak Cipta © Hak cipta atas kode dan materi asli aplikasi tetap dimiliki oleh pembuatnya, sesuai dengan hukum yang berlaku.</p>
 Merek (Trademark):
-Nama Brand: KasirKu
-Logo & Elemen Visual: Logo ikon Struk belanja dengan warna biru dan putih.
+<strong>Nama Brand: KasirKu</strong>
+<strong>Logo & Elemen Visual: Logo ikon Struk belanja dengan warna biru dan putih.</strong>
 <img src="KasirKu.jpg" alt="Gambar Logo KasirKu" width="150">
-Fungsi Perlindungan: Mencegah pengembang lain membuat Web serupa dengan nama atau logo yang membingungkan konsumen.
+<b>Fungsi Perlindungan: Mencegah pengembang lain membuat Web serupa dengan nama atau logo yang membingungkan konsumen.</b>
 
 
 <h2>C. Pemilihan Lisensi Distribusi</h2>
