@@ -1,8 +1,8 @@
 <h2>A. Identitas Produk Perangkat Lunak</h2>
 <p>Nama Aplikasi / Software: KasirKu</p>
-Kategori Produk: Aplikasi Kasir & Manajemen Stok UMKM 
-Deskripsi Singkat Fungsi Aplikasi:
-KasirKu ini dibuat untuk menggantikan pencatatan transaksi secara manual sehingga proses penjualan dapat dilakukan dengan lebih cepat dan data transaksi lebih mudah disimpan serta dicari kembali.
+<p>Kategori Produk: Aplikasi Kasir & Manajemen Stok UMKM</p>
+<p>Deskripsi Singkat Fungsi Aplikasi:
+KasirKu ini dibuat untuk menggantikan pencatatan transaksi secara manual sehingga proses penjualan dapat dilakukan dengan lebih cepat dan data transaksi lebih mudah disimpan serta dicari kembali.</p>
 <h2>B. Analisis Perlindungan HAKI Produk</h2>
 Hak Cipta (Copyright):
 Objek Yang Dilindungi:
