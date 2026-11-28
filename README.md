@@ -17,7 +17,7 @@ Logo & Elemen Visual: Logo ikon Struk belanja dengan warna biru dan putih.
 Fungsi Perlindungan: Mencegah pengembang lain membuat Web serupa dengan nama atau logo yang membingungkan konsumen.
 
 
-C. Pemilihan Lisensi Distribusi
+<h2>C. Pemilihan Lisensi Distribusi</h2>
 Jenis Lisensi Yang Dipilih: MIT License
 Alasan Pemilihan Lisensi: Saya memilih MIT License karna, MIT License memang mengizinkan siapa saja untuk menggunakan, memodifikasi, mendistribusikan, bahkan menjual kembali software tersebut secara komersial. Namun, lisensi MIT memiliki syarat mutlak, yaitu Andi wajib menyertakan teks lisensi asli dan hak cipta (copyright notice) milik Budi di dalam software yang ia distribusikan atau jual. Karena Andi menghapus identitas Budi, mengubah nama logo menjadi brand-nya sendiri, dan mengklaimnya sebagai karyanya sendiri tanpa izin, Andi telah melanggar ketentuan lisensi tersebut (pelanggaran kontrak lisensi dan hak moral pencipta).
 Draf Berkas LICENSE (Siap Diunggah ke Repositori / GitHub):
@@ -26,7 +26,7 @@ MIT License
 
 Copyright (c) 2026 Nisa Nurjanah
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
+<em>Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
 to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
@@ -34,7 +34,7 @@ copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+copies or substantial portions of the Software.</em>
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
