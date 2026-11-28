@@ -4,27 +4,27 @@
 <p>Deskripsi Singkat Fungsi Aplikasi:
 KasirKu ini dibuat untuk menggantikan pencatatan transaksi secara manual sehingga proses penjualan dapat dilakukan dengan lebih cepat dan data transaksi lebih mudah disimpan serta dicari kembali.</p>
 <h2>B. Analisis Perlindungan HAKI Produk</h2>
-Hak Cipta (Copyright):
-Objek Yang Dilindungi:
-Kode Sumber (Source Code) HTML, CSS untuk antarmuka pengguna (frontend) dan SQL (backend).
-Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Figma (file layout, skema warna, dan ikon kustom).
-Dokumen Perancangan Web KasirKu dibuat berbentuk Word
-Pernyataan Hak Cipta: Hak Cipta © Hak cipta atas kode dan materi asli aplikasi tetap dimiliki oleh pembuatnya, sesuai dengan hukum yang berlaku.
+<h4>Hak Cipta (Copyright):</h4>
+<h5>Objek Yang Dilindungi:
+Kode Sumber (Source Code) HTML, CSS untuk antarmuka pengguna (frontend) dan SQL (backend).</h5>
+<h5>Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Figma (file layout, skema warna, dan ikon kustom).</h5>
+<p></p>Dokumen Perancangan Web KasirKu dibuat berbentuk Word</p>
+<p>Pernyataan Hak Cipta: Hak Cipta © Hak cipta atas kode dan materi asli aplikasi tetap dimiliki oleh pembuatnya, sesuai dengan hukum yang berlaku.</p>
 Merek (Trademark):
 Nama Brand: KasirKu
 Logo & Elemen Visual: Logo ikon Struk belanja dengan warna biru dan putih.
-<img src="KasirKu.jpg" alt="Gambar Logo KasirKu" width="300">
+<img src="KasirKu.jpg" alt="Gambar Logo KasirKu" width="150">
 Fungsi Perlindungan: Mencegah pengembang lain membuat Web serupa dengan nama atau logo yang membingungkan konsumen.
 
 
 <h2>C. Pemilihan Lisensi Distribusi</h2>
 <p>Jenis Lisensi Yang Dipilih: MIT License</p>
 <p>Alasan Pemilihan Lisensi: Saya memilih MIT License karna, MIT License memang mengizinkan siapa saja untuk menggunakan, memodifikasi, mendistribusikan, bahkan menjual kembali software tersebut secara komersial.</p>
-Draf Berkas LICENSE (Siap Diunggah ke Repositori / GitHub):
+<h3>Draf Berkas LICENSE (Siap Diunggah ke Repositori / GitHub):</h3>
 
-MIT License
+<u>MIT License</u>
 
-Copyright (c) 2026 Nisa Nurjanah
+<mark>Copyright (c) 2026 Nisa Nurjanah</mark>
 
 <em>Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
