@@ -13,7 +13,7 @@ Pernyataan Hak Cipta: Hak Cipta © Hak cipta atas kode dan materi asli aplikasi 
 Merek (Trademark):
 Nama Brand: KasirKu
 Logo & Elemen Visual: Logo ikon Struk belanja dengan warna biru dan putih.
-<img src="KasirKu.jpg" alt="Gambar Logo KasirKu" width="50" height="50">
+<img src="KasirKu.jpg" alt="Gambar Logo KasirKu" width="50">
 Fungsi Perlindungan: Mencegah pengembang lain membuat Web serupa dengan nama atau logo yang membingungkan konsumen.
 
 
