@@ -11,7 +11,7 @@ Kode Sumber (Source Code) HTML, CSS untuk antarmuka pengguna (frontend) dan SQL 
 <h5>Dokumen Perancangan Web KasirKu dibuat berbentuk Word</h5>
 <h5>Pernyataan Hak Cipta: Hak Cipta © Hak cipta atas kode dan materi asli aplikasi tetap dimiliki oleh pembuatnya, sesuai dengan hukum yang berlaku.</h5>
 <p>Merek (Trademark):</p>
-<strong>Nama Brand: KasirKu</strong>
+<p><strong>Nama Brand: KasirKu</strong></p>
 <strong>Logo & Elemen Visual: Logo ikon Struk belanja dengan warna biru dan putih.</strong>
 <img src="KasirKu.jpg" alt="Gambar Logo KasirKu" width="150">
 <b>Fungsi Perlindungan: Mencegah pengembang lain membuat Web serupa dengan nama atau logo yang membingungkan konsumen.</b>
